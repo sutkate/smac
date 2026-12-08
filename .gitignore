@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.uv/
+
+# Environment variables and secrets
+.env
+tg_app/.env
+logs/
+.env.*
+!.env.example
+!.env.template
+.envrc
+*.secret
+*.local
+secrets/
+
+# uv cache
+.uv-cache/
+
+# Build and packaging
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+parts/
+sdist/
+*.egg-info/
+*.egg
+wheelhouse/
+
+# Tests and coverage
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Type checking and linting
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.typing/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+.history/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*.orig
+*.bak
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+db.sqlite3-journal
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
