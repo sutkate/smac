@@ -1,0 +1,62 @@
+[
+    {
+        "Algorithm":  "qmix",
+        "Seed":  1,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "qmix",
+        "Seed":  2,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "qmix",
+        "Seed":  3,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "qmix",
+        "Seed":  4,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "qmix",
+        "Seed":  5,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "mappo",
+        "Seed":  1,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "mappo",
+        "Seed":  2,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "mappo",
+        "Seed":  3,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "mappo",
+        "Seed":  4,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    },
+    {
+        "Algorithm":  "mappo",
+        "Seed":  5,
+        "Map":  "2m_vs_1z",
+        "Steps":  500000
+    }
+]

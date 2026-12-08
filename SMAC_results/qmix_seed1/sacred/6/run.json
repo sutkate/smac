@@ -1,0 +1,109 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "F:\\src\\PythonProject7\\epymarl\\src",
+    "dependencies": [
+      "numpy==2.2.0",
+      "pyyaml==5.3.1",
+      "sacred==0.8.7",
+      "torch==2.15.0"
+    ],
+    "mainfile": "main.py",
+    "name": "pymarl",
+    "repositories": [
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      },
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      },
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources\\main_d5d1cad4c147a0b5b922a69036ced570.py"
+      ],
+      [
+        "run.py",
+        "_sources\\run_485ae8382f14fb30b55dac269cff0aee.py"
+      ],
+      [
+        "utils\\logging.py",
+        "_sources\\logging_31034dff59fae30d08263ccee141603c.py"
+      ]
+    ]
+  },
+  "heartbeat": "2026-12-07T18:35:16.273115",
+  "host": {
+    "ENV": {},
+    "cpu": "AMD Ryzen 9 5900X 12-Core Processor",
+    "hostname": "DESKTOP-01C2AC5",
+    "os": [
+      "Windows",
+      "Windows-10-10.0.19045-SP0"
+    ],
+    "python_version": "3.12.4"
+  },
+  "meta": {
+    "command": "my_main",
+    "config_updates": {
+      "env_args": {
+        "map_name": "2m_vs_1z"
+      },
+      "local_results_path": "F:\\src\\PythonProject7\\epymarl\\results\\batches\\full_2026-12-07_20-41-14-968\\qmix_seed1",
+      "save_model": true,
+      "save_model_interval": 50000,
+      "seed": 1,
+      "t_max": 500000
+    },
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": "F:\\src\\PythonProject7\\epymarl\\results\\batches\\full_2026-12-07_20-41-14-968\\qmix_seed1\\sacred",
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false,
+      "COMMAND": null,
+      "UPDATE": [
+        "env_args.map_name=2m_vs_1z",
+        "seed=1",
+        "t_max=500000",
+        "save_model=True",
+        "save_model_interval=50000",
+        "local_results_path=F:\\src\\PythonProject7\\epymarl\\results\\batches\\full_2026-12-07_20-41-14-968\\qmix_seed1"
+      ],
+      "help": false,
+      "with": true
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-12-07T17:41:19.455008",
+  "status": "COMPLETED",
+  "stop_time": "2026-12-07T18:35:16.111563"
+}

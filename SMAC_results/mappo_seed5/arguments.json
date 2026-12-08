@@ -1,0 +1,13 @@
+[
+    "src/main.py",
+    "--config=mappo",
+    "--env-config=sc2",
+    "--file_storage=F:\\src\\PythonProject7\\epymarl\\results\\batches\\full_2026-12-07_20-41-14-968\\mappo_seed5\\sacred",
+    "with",
+    "env_args.map_name=2m_vs_1z",
+    "seed=5",
+    "t_max=500000",
+    "save_model=True",
+    "save_model_interval=50000",
+    "local_results_path=F:\\src\\PythonProject7\\epymarl\\results\\batches\\full_2026-12-07_20-41-14-968\\mappo_seed5"
+]
